@@ -9,6 +9,7 @@ tags:
   - hobbies
 my score: ""
 ---
+
 | ![[Attachments/Books/In the Miso Soup.jpg]] | <strong>Author:</strong> Ryu Murakami<br><strong>Published:</strong> 2003<br><strong>Pages:</strong> 192<br><a href='https://www.amazon.co.jp/s?k=In%20the%20Miso%20Soup%20Ryu%20Murakami'>Amazon search</a> |
 | --- | --- |
 

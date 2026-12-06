@@ -13,9 +13,8 @@ kindle-author: David Goggins
 kindle-highlightsCount: 10
 aliases:
 ---
-# Can't Hurt Me
-## Metadata
-* Author: [[David Goggins]]
+| ![[Attachments/Books/Cant Hurt Me.jpg]] | <strong>Author:</strong> David Goggins<br><strong>Published:</strong> 2018<br><strong>Pages:</strong> 364<br><a href='https://www.amazon.co.jp/s?k=Can%27%27t%20Hurt%20Me%20David%20Goggins'>Amazon search</a> |
+| --- | --- |
 
 ## Highlights
 Steam billowed all around me. It rippled off my skin and poured from my soul. — location: [772]() ^ref-39960

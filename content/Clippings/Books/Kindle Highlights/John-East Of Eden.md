@@ -12,9 +12,8 @@ kindle-title: East Of Eden (John Steinbeck) (z-library.sk, 1lib.sk, z-lib.sk)
 kindle-author: 'John Steinbeck'
 kindle-highlightsCount: 2
 ---
-# East Of Eden (John Steinbeck) (z-library.sk, 1lib.sk, z-lib.sk)
-## Metadata
-* Author: [[John Steinbeck]]
+| ![[Attachments/Books/East of Eden.jpg]] | <strong>Author:</strong> John Steinbeck<br><strong>Published:</strong> 1952<br><strong>Pages:</strong> 601<br><a href='https://www.amazon.co.jp/s?k=East%20of%20Eden%20John%20Steinbeck'>Amazon search</a> |
+| --- | --- |
 
 ## Highlights
 failed, and he returned to California, continuing — location: [6]() ^ref-86680

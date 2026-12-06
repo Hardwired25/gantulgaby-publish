@@ -28,6 +28,7 @@ Sunday — location: [1750]() ^ref-76861
 
 ---
 
+
 wearing himself out, working to no avail; the beard of foreign cut was an ineffective cover for the face Georg had known since they were children, while the yellow of that face seemed to point to some incipient illness. As he had told Georg, he had no proper connections with the colony* of his own people there, but — location: [1756]() ^ref-22175
 
 *Note*: Amazing

@@ -12,9 +12,8 @@ kindle-title: In the Miso Soup
 kindle-author: 'Ryu Murakami'
 kindle-highlightsCount: 18
 ---
-# In the Miso Soup
-## Metadata
-* Author: [[Ryu Murakami]]
+| ![[Attachments/Books/In the Miso Soup.jpg]] | <strong>Author:</strong> Ryu Murakami<br><strong>Published:</strong> 2003<br><strong>Pages:</strong> 192<br><a href='https://www.amazon.co.jp/s?k=In%20the%20Miso%20Soup%20Ryu%20Murakami'>Amazon search</a> |
+| --- | --- |
 
 ## Highlights
 “I’m thirty-five.” — location: [112]() ^ref-14607
