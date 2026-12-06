@@ -1,5 +1,12 @@
 ---
-title: "The Metamorphosis and Other Stories (Oxford World's Classics)-Oxford University Press, USA (2009)" author: "Franz Kafka" published-year: 2009 pages: 208 status: reading tags:   - books   - hobbies
+title: "The Metamorphosis and Other Stories (Oxford World's Classics)-Oxford University Press, USA (2009)"
+author: "Franz Kafka"
+published-year: 2009
+pages: 208
+status: reading
+tags:
+  - books
+  - hobbies
 kindle-bookId: '5648'
 kindle-title: Franz Kafka, Ritchie Robertson (The Metamorphosis;Other Stories (Oxford World's Classics)-Oxford University Press, USA (2009))
 kindle-author: 'Unknown'

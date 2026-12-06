@@ -1,5 +1,12 @@
 ---
-title: "Weep Not, Child" author: "Ngũgĩ wa Thiong'o" published-year: 1964 pages: 136 status: reading tags:   - books   - hobbies
+title: "Weep Not, Child"
+author: "Ngũgĩ wa Thiong'o"
+published-year: 1964
+pages: 136
+status: reading
+tags:
+  - books
+  - hobbies
 kindle-bookId: '71269'
 kindle-title: Weep Not, Child (Ngugi Wa Thiongo  Ben Okri) (z-library.sk, 1lib.sk, z-lib.sk)
 kindle-author: 'Ngugi Wa Thiong'o'

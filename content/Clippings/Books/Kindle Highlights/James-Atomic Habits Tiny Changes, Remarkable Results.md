@@ -1,5 +1,12 @@
 ---
-title: "Atomic Habits: Tiny Changes, Remarkable Results" author: "James Clear" published-year: 2018 pages: 320 status: reading tags:   - books   - hobbies
+title: "Atomic Habits: Tiny Changes, Remarkable Results"
+author: "James Clear"
+published-year: 2018
+pages: 320
+status: reading
+tags:
+  - books
+  - hobbies
 kindle-bookId: '74958'
 kindle-title: Atomic Habits: Tiny Changes, Remarkable Results
 kindle-author: 'James Clear'

@@ -1,5 +1,12 @@
 ---
-title: "East of Eden" author: "John Steinbeck" published-year: 1952 pages: 601 status: reading tags:   - books   - hobbies
+title: "East of Eden"
+author: "John Steinbeck"
+published-year: 1952
+pages: 601
+status: reading
+tags:
+  - books
+  - hobbies
 kindle-bookId: '51750'
 kindle-title: East Of Eden (John Steinbeck) (z-library.sk, 1lib.sk, z-lib.sk)
 kindle-author: 'John Steinbeck'

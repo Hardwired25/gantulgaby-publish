@@ -1,5 +1,12 @@
 ---
-title: "In the Miso Soup" author: "Ryu Murakami" published-year: 2003 pages: 192 status: reading tags:   - books   - hobbies
+title: "In the Miso Soup"
+author: "Ryu Murakami"
+published-year: 2003
+pages: 192
+status: reading
+tags:
+  - books
+  - hobbies
 kindle-bookId: '31200'
 kindle-title: In the Miso Soup
 kindle-author: 'Ryu Murakami'

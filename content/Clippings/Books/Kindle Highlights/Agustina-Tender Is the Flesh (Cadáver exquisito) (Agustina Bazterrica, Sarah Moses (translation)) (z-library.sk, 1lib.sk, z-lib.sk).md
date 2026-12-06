@@ -1,5 +1,12 @@
 ---
-title: "Tender Is the Flesh" author: "Agustina Bazterrica" published-year: 2020 pages: 224 status: reading tags:   - books   - hobbies
+title: "Tender Is the Flesh"
+author: "Agustina Bazterrica"
+published-year: 2020
+pages: 224
+status: reading
+tags:
+  - books
+  - hobbies
 kindle-bookId: '94287'
 kindle-title: Tender Is the Flesh (Cadáver exquisito) (Agustina Bazterrica, Sarah Moses (translation)) (z-library.sk, 1lib.sk, z-lib.sk)
 kindle-author: 'Agustina Bazterrica'

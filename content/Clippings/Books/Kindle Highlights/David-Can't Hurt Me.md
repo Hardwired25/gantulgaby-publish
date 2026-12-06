@@ -1,5 +1,12 @@
 ---
-title: "Can't Hurt Me" author: "David Goggins" published-year: 2018 pages: 364 status: reading tags:   - books   - hobbies
+title: "Can't Hurt Me"
+author: "David Goggins"
+published-year: 2018
+pages: 364
+status: reading
+tags:
+  - books
+  - hobbies
 kindle-bookId: "55470"
 kindle-title: Can't Hurt Me
 kindle-author: David Goggins

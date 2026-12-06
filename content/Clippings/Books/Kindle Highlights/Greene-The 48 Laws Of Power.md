@@ -1,5 +1,12 @@
 ---
-title: "The 48 Laws of Power" author: "Robert Greene" published-year: 1998 pages: 452 status: reading tags:   - books   - hobbies
+title: "The 48 Laws of Power"
+author: "Robert Greene"
+published-year: 1998
+pages: 452
+status: reading
+tags:
+  - books
+  - hobbies
 kindle-bookId: '48666'
 kindle-title: The 48 Laws Of Power (The Modern Machiavellian Robert Greene)
 kindle-author: 'Greene, Robert'

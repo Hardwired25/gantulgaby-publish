@@ -1,5 +1,12 @@
 ---
-title: "The Art of Doing Science and Engineering: Learning to Learn" author: "R. Hamming" published-year: 2000 pages: 452 status: reading tags:   - books   - hobbies
+title: "The Art of Doing Science and Engineering: Learning to Learn"
+author: "R. Hamming"
+published-year: 2000
+pages: 452
+status: reading
+tags:
+  - books
+  - hobbies
 kindle-bookId: '64731'
 kindle-title: The Art of Doing Science and Engineering: Learning to Learn
 kindle-author: 'Unknown'

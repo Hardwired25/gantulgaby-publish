@@ -1,5 +1,12 @@
 ---
-title: "Thinking, Fast and Slow" author: "Daniel Kahneman" published-year: 2011 pages: 512 status: reading tags:   - books   - hobbies
+title: "Thinking, Fast and Slow"
+author: "Daniel Kahneman"
+published-year: 2011
+pages: 512
+status: reading
+tags:
+  - books
+  - hobbies
 kindle-bookId: '32246'
 kindle-title: Thinking, Fast and Slow
 kindle-author: 'Kahneman, Daniel'

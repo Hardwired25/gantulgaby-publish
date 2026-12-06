@@ -1,5 +1,12 @@
 ---
-title: "The Value of Others" author: "Orion Taraban" published-year: null pages: null status: reading tags:   - books   - hobbies
+title: "The Value of Others"
+author: "Orion Taraban"
+published-year: null
+pages: null
+status: reading
+tags:
+  - books
+  - hobbies
 kindle-bookId: '92504'
 kindle-title: The Value of Others: Understanding the Economic Model of Relationships to Get (and Keep) More of What You Want in the Sexual Marketplace
 kindle-author: 'Taraban, Orion'
